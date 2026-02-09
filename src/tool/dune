@@ -1,0 +1,4 @@
+(executable
+ (public_name cmdliner)
+ (name cmdliner_main)
+ (libraries cmdliner))
